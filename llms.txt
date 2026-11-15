@@ -13,7 +13,7 @@ Contém links de afiliado Mercado Livre.
 
 ## Guias de compra
 - [Como escolher console de videogame: o que comparar antes de comprar](https://marcusviniciusps08-hue.github.io/fase-extra/guias/como-escolher-console-de-videogame/)
-- [Consoles de videogame até R$ 650: opções e preços](https://marcusviniciusps08-hue.github.io/fase-extra/guias/consoles-de-videogame-ate-650/)
+- [Consoles de videogame até R$ 2.000: opções e preços](https://marcusviniciusps08-hue.github.io/fase-extra/guias/consoles-de-videogame-ate-2000/)
 - [Como escolher controle de jogos: o que comparar antes de comprar](https://marcusviniciusps08-hue.github.io/fase-extra/guias/como-escolher-controle-de-jogos/)
 - [Controles de jogos até R$ 300: opções e preços](https://marcusviniciusps08-hue.github.io/fase-extra/guias/controles-de-jogos-ate-300/)
 - [Como escolher cabo de áudio e vídeo: o que comparar antes de comprar](https://marcusviniciusps08-hue.github.io/fase-extra/guias/como-escolher-cabo-de-audio-e-video/)
