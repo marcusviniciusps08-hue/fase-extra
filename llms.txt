@@ -8,7 +8,6 @@ Contém links de afiliado Mercado Livre.
 - [Controles de jogos](https://marcusviniciusps08-hue.github.io/fase-extra/categoria/controles-de-jogos/)
 - [Jogos e acessórios de videogame](https://marcusviniciusps08-hue.github.io/fase-extra/categoria/jogos-e-acessorios-de-videogame/)
 - [Consoles de videogame](https://marcusviniciusps08-hue.github.io/fase-extra/categoria/consoles-de-videogame/)
-- [Fones de ouvido](https://marcusviniciusps08-hue.github.io/fase-extra/categoria/fones-de-ouvido/)
 - [Outros produtos](https://marcusviniciusps08-hue.github.io/fase-extra/categoria/outros-produtos/)
 
 ## Guias de compra
@@ -19,7 +18,7 @@ Contém links de afiliado Mercado Livre.
 - [Como escolher cabo de áudio e vídeo: o que comparar antes de comprar](https://marcusviniciusps08-hue.github.io/fase-extra/guias/como-escolher-cabo-de-audio-e-video/)
 - [Cabos e adaptadores de áudio e vídeo até R$ 30: opções e preços](https://marcusviniciusps08-hue.github.io/fase-extra/guias/cabos-e-adaptadores-de-audio-e-video-ate-30/)
 - [Como escolher fone de ouvido: o que comparar antes de comprar](https://marcusviniciusps08-hue.github.io/fase-extra/guias/como-escolher-fone-de-ouvido/)
-- [Fones de ouvido até R$ 70: opções e preços](https://marcusviniciusps08-hue.github.io/fase-extra/guias/fones-de-ouvido-ate-70/)
+- [Fones de ouvido até R$ 450: opções e preços](https://marcusviniciusps08-hue.github.io/fase-extra/guias/fones-de-ouvido-ate-450/)
 
 ## Comparativos
 - [Console Portátil Brick Game 9999 Jogos Vermelho AA vs KIT 2 Mini Video Games Portáteis 9999 Em: comparativo](https://marcusviniciusps08-hue.github.io/fase-extra/comparativos/console-portatil-brick-game-9999-jogos-vermelho-aa-vs-kit-2-mini-video-games-portateis-999/)
@@ -30,7 +29,7 @@ Contém links de afiliado Mercado Livre.
 - [Controle Para Xbox 360 Com Fio Joystick Manete vs Kit 2 Controles Para Ps2 e PS1 Com: comparativo](https://marcusviniciusps08-hue.github.io/fase-extra/comparativos/controle-para-xbox-360-com-fio-joystick-manete-vs-kit-2-controles-para-ps2-e-ps1-com/)
 - [Adaptador Hdmi 8k 4k L 90 Graus Macho vs Adaptador De Vídeo Ps2 Para Hdmi Full Hd: comparativo](https://marcusviniciusps08-hue.github.io/fase-extra/comparativos/adaptador-hdmi-8k-4k-l-90-graus-macho-vs-adaptador-de-video-ps2-para-hdmi-full-hd/)
 - [Fone De Ouvido Headset Office Usb Microfone Reunião vs Headset Gamer V-Shield RGB USB Com Microfone Flexível: comparativo](https://marcusviniciusps08-hue.github.io/fase-extra/comparativos/fone-de-ouvido-headset-office-usb-microfone-reuniao-vs-headset-gamer-v-shield-rgb-usb-com-/)
-- [Fone De Ouvido Retorno Kz Edx Pro X vs Fones de ouvido Jbl Endurance Race 2 Bluetooth: comparativo](https://marcusviniciusps08-hue.github.io/fase-extra/comparativos/fone-de-ouvido-retorno-kz-edx-pro-x-vs-fones-de-ouvido-jbl-endurance-race-2-bluetooth/)
+- [Fones de ouvido Jbl Endurance Race 2 Bluetooth vs Fone De Ouvido Jbl Endurance Race 2 Bluetooth: comparativo](https://marcusviniciusps08-hue.github.io/fase-extra/comparativos/fones-de-ouvido-jbl-endurance-race-2-bluetooth-vs-fone-de-ouvido-jbl-endurance-race-2-blue/)
 
 ## Sobre
 - [Sobre e afiliação](https://marcusviniciusps08-hue.github.io/fase-extra/sobre/)
